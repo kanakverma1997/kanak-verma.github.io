@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kanak Verma — DevOps and Cloud Engineer portfolio." />
+  <title>Kanak Verma | DevOps & Cloud Engineer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--bg:#080d19;--panel:#101a2b;--panel2:#0d1524;--text:#edf4ff;--muted:#9aabc4;--blue:#62a8ff;--cyan:#56e0dc;--line:rgba(151,184,230,.16);--glow:0 0 45px rgba(73,151,255,.18)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(28,92,166,.19),transparent 35%),var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,calc(100% - 42px));margin:auto}.mono{font-family:"DM Mono",monospace;color:var(--cyan);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+    header{position:sticky;top:0;z-index:10;background:rgba(8,13,25,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.15rem}.brand b{color:var(--cyan)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:.9rem}.navlinks a:hover{color:var(--cyan)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(98,168,255,.5);padding:11px 17px;border-radius:9px;color:#fff;background:rgba(62,133,220,.13);font-weight:700;font-size:.88rem;transition:.2s}.nav-cta:hover,.btn:hover{transform:translateY(-2px);background:rgba(62,133,220,.25);box-shadow:var(--glow)}.btn.primary{background:linear-gradient(110deg,#367fe0,#36b9c7);border:0;color:#06111d}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:35px;padding:80px 0 95px}.eyebrow{display:flex;align-items:center;gap:10px;margin-bottom:22px}.dot{height:8px;width:8px;border-radius:50%;background:#5ee6b2;box-shadow:0 0 14px #5ee6b2}.hero h1{font-size:clamp(3rem,7vw,5.7rem);line-height:1.02;letter-spacing:-.075em;margin:0 0 22px}.hero h1 span{background:linear-gradient(100deg,#fff 10%,#7dbaff 55%,#5ce2d8);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:650px;color:var(--muted);font-size:1.08rem;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.hero-meta{display:flex;gap:30px;margin-top:45px;flex-wrap:wrap}.meta strong{display:block;font-size:1.5rem}.meta small{color:var(--muted)}
+    .hero-art{position:relative;min-height:440px;display:grid;place-items:center}.orbit{position:absolute;width:380px;height:380px;border:1px solid rgba(93,172,255,.22);border-radius:50%;box-shadow:inset 0 0 55px rgba(49,125,220,.08),0 0 70px rgba(49,125,220,.08)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(86,224,220,.22);border-radius:50%;inset:28px}.orbit:after{inset:62px;border-style:solid;opacity:.5}.robot{position:relative;width:220px;height:260px;animation:float 4s ease-in-out infinite;filter:drop-shadow(0 20px 28px rgba(35,126,224,.24))}.robot-head{position:absolute;top:28px;left:29px;width:162px;height:128px;border-radius:38px 38px 48px 48px;background:linear-gradient(145deg,#e8f5ff,#8eafd0);border:5px solid #5e8fbd;box-shadow:inset -12px -12px 20px rgba(28,64,103,.18)}.robot-head:before{content:"";position:absolute;top:-20px;left:68px;width:20px;height:22px;border-radius:12px 12px 0 0;background:#70d9dd}.antenna{position:absolute;top:-35px;left:99px;width:5px;height:28px;background:#72dce0}.antenna:after{content:"";position:absolute;top:-8px;left:-5px;width:15px;height:15px;border-radius:50%;background:#72dce0;box-shadow:0 0 17px #72dce0}.face{position:absolute;inset:28px 19px 25px;background:#10243b;border-radius:24px;display:flex;justify-content:center;align-items:center;gap:25px}.eye{width:18px;height:23px;border-radius:50%;background:#62e8ed;box-shadow:0 0 15px #62e8ed;animation:blink 5s infinite}.mouth{position:absolute;bottom:17px;width:34px;height:8px;border-bottom:3px solid #62e8ed;border-radius:50%}.ear{position:absolute;top:69px;width:18px;height:42px;background:#77a9d4;border:3px solid #5e8fbd}.ear.left{left:12px;border-radius:12px 0 0 12px}.ear.right{right:12px;border-radius:0 12px 12px 0}.robot-body{position:absolute;top:166px;left:53px;width:114px;height:83px;border-radius:23px 23px 30px 30px;background:linear-gradient(145deg,#d7eaff,#759dc4);border:4px solid #5e8fbd}.core{position:absolute;top:20px;left:39px;width:29px;height:29px;border-radius:50%;background:#153d5d;border:5px solid #66e3e4;box-shadow:0 0 18px #4bd9e2}.arm{position:absolute;top:180px;width:23px;height:65px;border-radius:15px;background:#89afd4;border:3px solid #5e8fbd}.arm.left{left:28px;transform:rotate(15deg)}.arm.right{right:28px;transform:rotate(-15deg)}.float-tag{position:absolute;padding:9px 13px;background:rgba(16,30,49,.9);border:1px solid var(--line);border-radius:10px;color:#c8dcf7;font: .72rem "DM Mono",monospace;box-shadow:var(--glow)}.tag-one{top:70px;left:0}.tag-two{right:-5px;top:145px}.tag-three{bottom:60px;left:18px}
+    section{padding:95px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:38px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,rgba(20,34,55,.9),rgba(12,21,36,.9));border:1px solid var(--line);border-radius:16px;padding:25px;transition:.25s}.card:hover{transform:translateY(-5px);border-color:rgba(86,224,220,.42);box-shadow:var(--glow)}.icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(86,224,220,.1);color:var(--cyan);font-size:1.3rem;margin-bottom:17px}.card h3{margin:0 0 9px;font-size:1.08rem}.card p{color:var(--muted);font-size:.91rem;margin:0}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.chip{font: .76rem "DM Mono",monospace;color:#c5d9f3;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:rgba(98,168,255,.06)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.about-copy{color:var(--muted);font-size:1rem}.timeline{border-left:1px solid rgba(86,224,220,.35);padding-left:24px}.timeline-item{position:relative;padding:0 0 28px}.timeline-item:before{content:"";position:absolute;left:-30px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}.timeline-item h3{margin:0 0 5px}.timeline-item p{margin:0;color:var(--muted);font-size:.9rem}.note{border:1px solid rgba(86,224,220,.24);background:rgba(86,224,220,.06);padding:15px 17px;border-radius:10px;color:#c9e6e8;font-size:.86rem;margin-top:20px}
+    .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.project-top .icon{margin:0}.project-type{font: .7rem "DM Mono",monospace;color:var(--cyan)}.project-card{min-height:230px}.project-card a{display:inline-block;margin-top:17px;color:var(--blue);font-size:.84rem;font-weight:700}
+    .contact{display:grid;grid-template-columns:1fr .8fr;gap:35px;align-items:center}.contact-panel{padding:30px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#13243b,#0c1524)}.contact-panel p{color:var(--muted)}.contact-line{padding:13px 0;border-bottom:1px solid var(--line);color:#cfe0f5}.contact-line:last-child{border:0}.contact-line span{color:var(--muted);display:block;font-size:.75rem;font-family:"DM Mono",monospace}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.8rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .bot-launch{position:fixed;right:25px;bottom:23px;z-index:30;width:62px;height:62px;border:1px solid rgba(86,224,220,.55);border-radius:50%;background:linear-gradient(145deg,#183c5c,#102337);color:var(--cyan);font-size:1.65rem;box-shadow:0 8px 30px rgba(0,0,0,.35),0 0 25px rgba(86,224,220,.2);cursor:pointer}.chat{position:fixed;right:25px;bottom:98px;width:min(340px,calc(100vw - 35px));z-index:30;border:1px solid rgba(86,224,220,.35);border-radius:16px;overflow:hidden;background:#0d192a;box-shadow:0 18px 55px rgba(0,0,0,.5);display:none}.chat.open{display:block;animation:pop .2s ease}.chat-head{padding:15px;background:#142942;display:flex;align-items:center;gap:10px}.mini-bot{width:34px;height:34px;border-radius:10px;background:#d6ecff;color:#173858;display:grid;place-items:center}.chat-head small{display:block;color:var(--muted)}.chat-body{padding:16px;min-height:135px;color:#cbd9ec;font-size:.86rem}.chat-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:0 14px 14px}.chat-actions button{background:#142942;border:1px solid var(--line);color:#dceaff;border-radius:8px;padding:9px;cursor:pointer;font-size:.76rem}.chat-actions button:hover{border-color:var(--cyan)}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes blink{0%,45%,49%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:65px}.hero-art{min-height:390px}.grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact{grid-template-columns:1fr}}
+    @media(max-width:600px){.wrap{width:min(100% - 30px,1140px)}.navlinks{gap:12px;font-size:.75rem}.nav-cta{display:none}.hero{padding:55px 0}.hero h1{font-size:3.2rem}.hero-meta{gap:20px}.grid{grid-template-columns:1fr}.orbit{width:310px;height:310px}.hero-art{min-height:350px}.robot{transform:scale(.88)}section{padding:70px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">KANAK<span><b>.</b></span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero wrap" id="home" style="border:0">
+    <div>
+      <div class="eyebrow mono"><span class="dot"></span> Available for DevOps & Cloud opportunities</div>
+      <h1>Hi, I'm<br><span>Kanak Verma.</span></h1>
+      <p>DevOps & Cloud Engineer with 4+ years of experience at Infosys. Interested in building reliable cloud infrastructure, automating delivery workflows, and learning through hands-on engineering.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore my work&nbsp; ↓</a>
+        <a class="btn" href="#contact">Get in touch&nbsp; ↗</a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta"><strong>4+</strong><small>Years at Infosys</small></div>
+        <div class="meta"><strong>AWS</strong><small>Certified Developer</small></div>
+        <div class="meta"><strong>Multi-cloud</strong><small>AWS · GCP</small></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-label="Animated robot illustration">
+      <div class="orbit"></div><div class="float-tag tag-one">terraform init</div><div class="float-tag tag-two">kubectl get pods</div><div class="float-tag tag-three">CI/CD · CLOUD · AUTOMATION</div>
+      <div class="robot">
+        <div class="antenna"></div><div class="ear left"></div><div class="ear right"></div>
+        <div class="robot-head"><div class="face"><span class="eye"></span><span class="eye"></span><span class="mouth"></span></div></div>
+        <div class="robot-body"><div class="core"></div></div><div class="arm left"></div><div class="arm right"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="mono">01 / About me</div><h2>Engineering with a<br>learning mindset.</h2><p>A quick introduction to my background and the direction I'm growing in.</p></div>
+      <div class="about-grid">
+        <div><p class="about-copy">I'm a Computer Science Engineering graduate from Indore. I joined Infosys as a fresher and have built my professional experience across technology and support environments, while developing a strong interest in DevOps and cloud engineering.</p>
+          <p class="about-copy">My learning focuses on cloud platforms, CI/CD, containers, infrastructure as code, automation, and monitoring. I enjoy understanding how the pieces fit together—from source control to deployment and operations.</p>
+          <div class="note">This portfolio distinguishes hands-on practice and training from production experience. Project cards below are learning/lab projects unless explicitly stated otherwise.</div>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item"><h3>Infosys</h3><p>4+ years · Professional experience</p><p>Started as a fresher; developed experience across support and project environments, with DevOps-focused responsibilities and learning.</p></div>
+          <div class="timeline-item"><h3>Cloud & DevOps learning</h3><p>AWS · GCP · Containers · Automation</p><p>Building practical skills through guided learning, personal labs, and certification preparation.</p></div>
+          <div class="timeline-item"><h3>Education</h3><p>B.Tech · Computer Science Engineering · 2021</p><p>Indore, India</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="mono">02 / Technical toolkit</div><h2>Tools I work with<br>and keep exploring.</h2><p>Technologies across cloud, automation, containers, infrastructure, and observability.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">☁</div><h3>Cloud platforms</h3><p>Core cloud services, compute, storage, networking, identity, and managed Kubernetes concepts.</p><div class="chips"><span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">GKE</span></div></article>
+        <article class="card"><div class="icon">⇄</div><h3>CI/CD & version control</h3><p>Pipeline concepts, build and deployment workflows, source control, and automation.</p><div class="chips"><span class="chip">Jenkins</span><span class="chip">Git</span><span class="chip">GitHub Actions</span></div></article>
+        <article class="card"><div class="icon">▣</div><h3>Containers & orchestration</h3><p>Container images, Docker workflows, Kubernetes objects, deployments, and services.</p><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Helm</span></div></article>
+        <article class="card"><div class="icon">⌘</div><h3>Infrastructure as Code</h3><p>Declarative infrastructure, reusable configuration, provisioning, and configuration management.</p><div class="chips"><span class="chip">Terraform</span><span class="chip">Ansible</span></div></article>
+        <article class="card"><div class="icon">⌁</div><h3>Scripting & operating systems</h3><p>Command-line fundamentals and scripting for repeatable operational tasks.</p><div class="chips"><span class="chip">Linux</span><span class="chip">Bash</span><span class="chip">Python</span></div></article>
+        <article class="card"><div class="icon">◉</div><h3>Monitoring & security</h3><p>Metrics, dashboards, quality checks, and vulnerability scanning concepts.</p><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">SonarQube</span><span class="chip">Trivy</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="mono">03 / Selected lab work</div><h2>Learning by building.</h2><p>Hands-on practice projects that demonstrate concepts and implementation. These are personal/lab exercises, not claims of production deployments.</p></div>
+      <div class="grid">
+        <article class="card project-card"><div class="project-top"><div class="icon">☁</div><span class="project-type">AWS · LAB</span></div><h3>Cloud infrastructure environments</h3><p>Practised provisioning separate Dev, Staging, and Production-style environments using EC2, S3, and DynamoDB with Terraform.</p><div class="chips"><span class="chip">Terraform</span><span class="chip">EC2</span><span class="chip">S3</span><span class="chip">DynamoDB</span></div></article>
+        <article class="card project-card"><div class="project-top"><div class="icon">⇄</div><span class="project-type">CI/CD · PRACTICE</span></div><h3>Jenkins pipeline practice</h3><p>Practised Jenkins setup and pipeline concepts, including stages, agents, shared-library usage, and deployment workflow troubleshooting.</p><div class="chips"><span class="chip">Jenkins</span><span class="chip">Groovy</span><span class="chip">Git</span></div></article>
+        <article class="card project-card"><div class="project-top"><div class="icon">▣</div><span class="project-type">CONTAINERS · LAB</span></div><h3>Docker & Kubernetes fundamentals</h3><p>Hands-on learning with container images, pods, deployments, services, and common Kubernetes troubleshooting scenarios.</p><div class="chips"><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">YAML</span></div></article>
+        <article class="card project-card"><div class="project-top"><div class="icon">⌁</div><span class="project-type">GCP · LEARNING</span></div><h3>Google Cloud exploration</h3><p>Practised core GCP concepts and services, including compute, storage, and Google Kubernetes Engine fundamentals.</p><div class="chips"><span class="chip">GCP</span><span class="chip">Compute Engine</span><span class="chip">GKE</span></div></article>
+        <article class="card project-card"><div class="project-top"><div class="icon">◉</div><span class="project-type">OBSERVABILITY · LEARNING</span></div><h3>Monitoring fundamentals</h3><p>Explored metrics, dashboards, and alerting concepts for understanding application and infrastructure health.</p><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span></div></article>
+        <article class="card project-card"><div class="project-top"><div class="icon">⌘</div><span class="project-type">AUTOMATION · PRACTICE</span></div><h3>Infrastructure automation</h3><p>Learning reusable infrastructure configuration and repeatable provisioning workflows with Terraform and Ansible.</p><div class="chips"><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Bash</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <div class="section-head"><div class="mono">04 / Certification</div><h2>Credentials & learning.</h2></div>
+      <div class="grid">
+        <article class="card"><div class="icon">✓</div><h3>AWS Certified Developer – Associate</h3><p>Amazon Web Services certification.</p><div class="chips"><span class="chip">AWS</span><span class="chip">Associate</span></div></article>
+        <article class="card"><div class="icon">◎</div><h3>Google Cloud training</h3><p>Internal and official training in Google Cloud topics.</p><div class="chips"><span class="chip">GCP</span><span class="chip">Training</span></div></article>
+        <article class="card"><div class="icon">↗</div><h3>Continuous learning</h3><p>Ongoing practice in DevOps, cloud infrastructure, CI/CD, and automation.</p><div class="chips"><span class="chip">DevOps</span><span class="chip">Cloud</span></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact">
+      <div><div class="mono">05 / Contact</div><h2 style="font-size:clamp(2.3rem,5vw,4rem);line-height:1.08;letter-spacing:-.06em">Let's build<br>something reliable.</h2><p style="color:var(--muted);max-width:470px">Open to connecting about DevOps, cloud engineering, automation, and relevant opportunities.</p><a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a></div>
+      <div class="contact-panel"><h3>Kanak Verma</h3><p>DevOps & Cloud Engineer</p><div class="contact-line"><span>LOCATION</span>India</div><div class="contact-line"><span>EMAIL</span>Add your email address</div><div class="contact-line"><span>LINKEDIN</span>Add your LinkedIn profile URL</div><div class="contact-line"><span>GITHUB</span>Add your GitHub profile URL</div></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Kanak Verma. Built with curiosity and code.</span><span>Designed for the cloud ☁</span></div></footer>
+
+<div class="chat" id="chatBox" role="dialog" aria-label="Portfolio robot assistant">
+  <div class="chat-head"><div class="mini-bot">🤖</div><div><strong>KV Bot</strong><small>Kanak's portfolio assistant · Online</small></div></div>
+  <div class="chat-body" id="chatText">Hey! I'm KV Bot. I can give you a quick overview of Kanak's skills, projects, or certification. What would you like to know?</div>
+  <div class="chat-actions">
+    <button onclick="botReply('skills')">Technical skills</button><button onclick="botReply('projects')">Lab projects</button>
+    <button onclick="botReply('experience')">Experience</button><button onclick="botReply('certification')">Certification</button>
+  </div>
+</div>
+<button class="bot-launch" id="botButton" aria-label="Open robot assistant" onclick="toggleBot()">🤖</button>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  function toggleBot(){document.getElementById('chatBox').classList.toggle('open')}
+  function botReply(topic){
+    const replies={
+      skills:"Kanak is building skills across AWS and GCP, Jenkins, GitHub Actions, Docker, Kubernetes, Terraform, Ansible, Linux, Bash, Python, Prometheus, and Grafana.",
+      projects:"The portfolio highlights lab and learning work: Terraform environments with EC2/S3/DynamoDB, Jenkins pipeline practice, Docker and Kubernetes fundamentals, GCP exploration, and monitoring concepts.",
+      experience:"Kanak has 4+ years at Infosys. His background includes support and project environments, alongside a focus on growing into DevOps and cloud engineering.",
+      certification:"Kanak holds the AWS Certified Developer – Associate certification and has completed internal and official Google Cloud training."
+    };
+    document.getElementById('chatText').textContent=replies[topic]||"Choose a topic and I'll tell you more.";
+  }
+</script>
+</body>
+</html>
